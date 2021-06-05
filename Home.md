@@ -4,4 +4,4 @@ This wiki aims to:
 * Address caveats
 * Full install guide
 
-**_Are you new here? Well, let's start with an install guide: _**
+**Are you new here? Well, let's start with an install guide: **
