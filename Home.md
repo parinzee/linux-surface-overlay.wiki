@@ -4,6 +4,4 @@ This wiki aims to:
 * Address caveats
 * Full install guide
 
-**Are you new here? Well, let's start with** 
-
-[https://github.com/Parinz/linux-surface-overlay/wiki/Install-Guide](how to install Gentoo on your surface device)
+Are you new here? Well, let's start with [this!](https://github.com/Parinz/linux-surface-overlay/wiki/Install-Guide)
