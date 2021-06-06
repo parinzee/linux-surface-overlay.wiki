@@ -13,4 +13,9 @@ Unlike what most people think, you **can** install Gentoo from non-Gentoo live-c
 
 1. Download [Ubuntu](https://ubuntu.com/download/desktop/thank-you?version=20.04.2.0&architecture=amd64)
 2. Flash it into your USB drive (I recommend [Etcher](https://www.balena.io/etcher/))
-3. Eureka you've got the thing.
+3. Eureka you've got it.
+
+# Boot into the liveUSB
+You should already know how to do this but if you don't, you can check out the [official Microsoft guide](https://support.microsoft.com/en-us/surface/how-do-i-use-the-bios-uefi-on-surface-devices-0f5953d2-befa-3617-a0e5-9735945af774)
+
+Once you're in the first thing that you will want to do is partition your drive!
