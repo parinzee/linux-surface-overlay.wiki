@@ -1,5 +1,8 @@
 Are you new? Well, no worries this guide aims to provide you with an install guide that will change you from a non-Gentoo user to one! Alright, let's start!
 
+
+**DISCLAIMER: Installing Gentoo requires dedication and an openness towards learning new things. It also requires time. Please do this in the weekend. Right, let's go!**
+
 # Prerequisites
 You'll need:
 * A surface device
