@@ -8,7 +8,7 @@ Are you new? Well, no worries this guide aims to provide you with an install gui
 # Prerequisites
 You'll need:
 * A surface device
-* 8GB USB drive or larger
+* 4GB USB drive or larger
 * Patience
 * At least some knowledge about Linux, flashing USBs, and other things as this guide will focus on installing Gentoo.
 * **External Keyboards are no longer needed. (Kernel >= 5.13)**
