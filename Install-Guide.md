@@ -39,4 +39,4 @@ Firstly, you will need to turn off **Secure Boot**.
 
 6. Ensure that, _"Enable Boot from USB devices"_ is on. And drag the _USB Storage_ boot option, to the top.
 7. After you've done that, plug the USB that you have flashed into the surface. Then, navigate to the _Exit_ tab and click **Restart now**.
-8. If all goes well, you should boot into your Live USB.
+8. You should see the Manjaro Screen, select _Boot with Proprietary Software_.
